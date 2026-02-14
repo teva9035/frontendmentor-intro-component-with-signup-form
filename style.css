@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+
+    background-color: hsl(0, 100%, 74%);
+    background-image: url('./images/bg-intro-desktop.png');
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    width: 1110px;
+
+    display: flex;
+    align-items: center;
+    
+}
+
+.main-desc,
+.main-form {
+    width: 50%;
+}
+
+main .main-desc {
+    color: #fff;
+}
+
+main .main-desc h1 {
+    margin-bottom: 25px;
+
+    font-size: 49px;
+    line-height: 1.1;
+}
+
+main .main-form .alert-msg {
+    width: 85%;
+    padding: 15px;
+    margin-bottom: 20px;
+
+    border-radius: 8px;
+    
+    text-align: center;
+    
+    color: #fff;
+    background-color: hsl(248, 32%, 49%);
+    box-shadow: 2px 8px 0px 0px rgba(0,0,0, 0.3);
+}
+
+main .main-form form {
+    width: 85%;
+    padding: 30px;
+
+    border-radius: 8px;
+
+    background-color: #fff;
+}
+
+.main-form .form-control {
+    margin-bottom: 15px;
+}
+
+
+.main-form .form-control input {
+    width: 100%;
+    padding: 15px 25px;
+
+    border: 1px solid hsl(246, 25%, 77%);
+    border-radius: 5px;
+    outline: none;
+}
+
+
+.main-form .form-control input:focus {
+    border-color: hsl(248, 32%, 49%);
+}
+
+.main-form .submit-btn {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    border: 1px solid hsl(154, 56%, 44%);
+    border-bottom-width: 3px;
+    border-radius: 8px;
+
+    color: #fff;
+    background-color: hsl(154, 59%, 51%);
+}
+
+.main-form .end-msg {
+    font-size: 12px;
+    text-align: center;
+    color: hsl(246, 25%, 77%);
+}
+
+.main-form .end-msg .pink-color {
+    color: hsl(0, 100%, 74%);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 375px) {
+    body {
+        background-image: url('./images/bg-intro-mobile.png');
+    }
+
+    main {
+        width: 350px;
+        flex-direction: column;
+    }
+
+    .main-desc,
+    .main-form {
+        width: 100%
+    }
+
+    .main-desc {
+        margin-bottom: 70px;
+        text-align: center;
+    }
+
+    main .main-desc h1 {
+        font-size: 28px;
+    }
+    
+    main .main-desc p {
+        width: 90%;
+        margin: auto;
+    }
+    
+    main .main-form .alert-msg,
+    main .main-form form {
+        width: 100%;
+    }
+
+    main .main-form .alert-msg {
+        padding: 15px 70px;
+    }
+}
